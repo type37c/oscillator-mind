@@ -3,7 +3,7 @@ title: "振動子でコンピュータを作ってみたい"
 emoji: "〰️"
 type: "tech"
 topics: ["シミュレーション", "個人開発", "振動子"]
-published: false
+published: true
 ---
 
 僕は現在、個人でコンピュータの計算原理について研究しています。
